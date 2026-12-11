@@ -36,4 +36,4 @@ npm run dev
 - Real-time visualization
 
 ## 👨‍💻 Author
-Prajwalanish V
+Karan N
